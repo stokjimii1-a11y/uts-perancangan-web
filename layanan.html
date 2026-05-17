@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | Jems Riches Fely</title>
+    <style>
+        :root {
+            --primary: #f2a900;
+            --bg-dark: #121212;
+            --bg-card: #1e1e1e;
+            --text-light: #e0e0e0;
+        }
+
+        body {
+            background-color: var(--bg-dark);
+            color: var(--text-light);
+            font-family: 'Segoe UI', 'Courier New', monospace;
+            margin: 0;
+            line-height: 1.6;
+        }
+
+        nav {
+            background: #000;
+            border-bottom: 2px solid var(--primary);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+        }
+
+        nav ul li a {
+            color: var(--text-light);
+            text-decoration: none;
+            padding: 15px 25px;
+            display: block;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        nav ul li a:hover {
+            background: var(--primary);
+            color: #000;
+        }
+
+        header {
+            padding: 60px 20px;
+            text-align: center;
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://www.transparenttextures.com/patterns/carbon-fibre.png');
+            border-bottom: 5px solid var(--primary);
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin: 0;
+            color: var(--primary);
+            text-transform: uppercase;
+            letter-spacing: 5px;
+        }
+
+        main {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        section {
+            background: var(--bg-card);
+            padding: 30px;
+            border-radius: 4px;
+            border-left: 5px solid var(--primary);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+            margin-bottom: 20px;
+        }
+
+        h2 {
+            color: var(--primary);
+            text-transform: uppercase;
+            border-bottom: 1px solid #444;
+            padding-bottom: 10px;
+        }
+
+        h3 { color: var(--primary); margin-top: 0; }
+
+        footer {
+            text-align: center;
+            padding: 40px;
+            color: #666;
+            font-size: 0.8rem;
+            background: #0a0a0a;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="index.html">BERANDA</a></li>
+            <li><a href="tentang.html">BIODATA</a></li>
+            <li><a href="layanan.html">PROJECTS</a></li>
+            <li><a href="kontak.html">KONTAK</a></li>
+        </ul>
+    </nav>
+
+    <header>
+        <h1>MY PROJECTS</h1>
+    </header>
+
+    <main>
+        <section>
+            <h2>Apa yang Saya Lakukan?</h2>
+            <article>
+                <h3>01. UTS Perancangan Web</h3>
+                <p>Membangun sistem portofolio berbasis web menggunakan HTML5 dan CSS3 dengan konsep industrial dark mode.</p>
+            </article>
+            <hr style="border: 0; border-top: 1px solid #333; margin: 20px 0;">
+            <article>
+                <h3>02. Database Management</h3>
+                <p>Mempelajari struktur penyimpanan data yang efisien untuk sistem informasi kampus.</p>
+            </article>
+        </section>
+    </main>
+
+    <footer>
+        <p>2.0.26 | BUILT BY JEMS RICHES FELY |</p>
+    </footer>
+</body>
+</html>
